@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bistro | Fine Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">The<span>Bistro</span></div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu-section">Our Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#reservation" class="btn-nav">Book A Table</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="mobileMenu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Crafting Culinary <br><span class="highlight">Memories</span></h1>
+            <p>Experience an exceptional blend of locally-sourced ingredients, master craftsmanship, and a warm, inviting atmosphere.</p>
+            <div class="hero-buttons">
+                <a href="#menu-section" class="btn btn-primary">Explore Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Reserve Table</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu-section" class="menu-container">
+        <div class="section-header">
+            <h2>From Our Kitchen</h2>
+            <p>Freshly prepared daily by our expert culinary team.</p>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Dishes</button>
+            <button class="filter-btn" data-filter="mains">Mains</button>
+            <button class="filter-btn" data-filter="desserts">Desserts</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+            <div class="menu-card" data-category="mains">
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <h3>Ribeye Steak</h3>
+                        <span class="price">$34</span>
+                    </div>
+                    <p>Prime aged beef served with garlic herb butter, roasted asparagus, and truffle fries.</p>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="mains">
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <h3>Pan-Seared Salmon</h3>
+                        <span class="price">$28</span>
+                    </div>
+                    <p>Wild-caught salmon over a bed of lemon-herb quinoa and a light citrus reduction.</p>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="desserts">
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <h3>Molten Lava Cake</h3>
+                        <span class="price">$12</span>
+                    </div>
+                    <p>Rich dark chocolate cake with a liquid center, served with vanilla bean gelato.</p>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="mains">
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <h3>Truffle Mushroom Risotto</h3>
+                        <span class="price">$24</span>
+                    </div>
+                    <p>Arborio rice cooked slowly with wild forest mushrooms, finished with parmesan cheese.</p>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="desserts">
+                <div class="menu-info">
+                    <div class="menu-title-row">
+                        <h3>Classic Tiramisu</h3>
+                        <span class="price">$10</span>
+                    </div>
+                    <p>Espresso-soaked ladyfingers layered with rich whipped mascarpone and cocoa powder.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2>Our Story</h2>
+            <p>Founded with a passion for genuine hospitality, The Bistro brings sophisticated flavors to your neighborhood. We believe great food starts with authentic partnerships with local farmers and artisans, resulting in seasonal menus that honor traditional techniques with a modern twist.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 The Bistro. All rights reserved.</p>
+    </footer>
+
+    <script src="script.java"></script>
+</body>
+
+</html>
